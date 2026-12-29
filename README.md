@@ -191,6 +191,10 @@ GitHub Actions. It builds the source and four platform gems, publishes them
 through RubyGems trusted publishing (no MFA code needed) and tags the release.
 Versions already on RubyGems are skipped, so a failed run can be rerun.
 
+## Versioning
+
+This gem follows [Semantic Versioning](https://semver.org). Only the latest release gets fixes, including security fixes.
+
 ## Contributing
 
 1. Fork it
